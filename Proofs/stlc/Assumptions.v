@@ -1,0 +1,135 @@
+(* Print Assumptions for every claim theorem of the STLC mutants (and the generic lemmas). *)
+From RE.stlc Require StlcLib.
+Print Assumptions RE.stlc.StlcLib.sf_preserve.
+Print Assumptions RE.stlc.StlcLib.sf_correct.
+Print Assumptions RE.stlc.StlcLib.single_factor.
+Print Assumptions RE.stlc.StlcLib.multi_factor.
+Print Assumptions RE.stlc.StlcLib.refined_covers_multi.
+From RE.stlc.stlc_1 Require Claims.
+Print Assumptions RE.stlc.stlc_1.Claims.bug_soundness_fuel.
+Print Assumptions RE.stlc.stlc_1.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_1.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_1.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_1.Claims.multi_covered.
+Print Assumptions RE.stlc.stlc_1.Claims.multi_outside_b.
+Print Assumptions RE.stlc.stlc_1.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_1.Claims.bug_soundness_refuted.
+Print Assumptions RE.stlc.stlc_1.Claims.bug_soundness_single_refuted.
+Print Assumptions RE.stlc.stlc_1.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_1.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_1.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_1.Claims.footprint_b_minus_F.
+From RE.stlc.stlc_2 Require Claims.
+Print Assumptions RE.stlc.stlc_2.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_2.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_2.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_2.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_2.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_2.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_2.Claims.bug_soundness_refuted.
+Print Assumptions RE.stlc.stlc_2.Claims.footprint_b_minus_F.
+Print Assumptions RE.stlc.stlc_2.Claims.refined_fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_2.Claims.multi_covered_refuted.
+From RE.stlc.stlc_3 Require Claims.
+Print Assumptions RE.stlc.stlc_3.Claims.bug_soundness_fuel.
+Print Assumptions RE.stlc.stlc_3.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_3.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_3.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_3.Claims.multi_covered.
+Print Assumptions RE.stlc.stlc_3.Claims.multi_outside_b.
+Print Assumptions RE.stlc.stlc_3.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_3.Claims.bug_soundness_refuted.
+Print Assumptions RE.stlc.stlc_3.Claims.bug_soundness_single_refuted.
+Print Assumptions RE.stlc.stlc_3.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_3.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_3.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_3.Claims.footprint_b_minus_F.
+From RE.stlc.stlc_4 Require Claims.
+Print Assumptions RE.stlc.stlc_4.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_4.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_4.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_4.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_4.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_4.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_4.Claims.bug_soundness_refuted.
+Print Assumptions RE.stlc.stlc_4.Claims.footprint_b_minus_F.
+Print Assumptions RE.stlc.stlc_4.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_4.Claims.multi_covered.
+From RE.stlc.stlc_5 Require Claims.
+Print Assumptions RE.stlc.stlc_5.Claims.bug_soundness_fuel.
+Print Assumptions RE.stlc.stlc_5.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_5.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_5.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_5.Claims.multi_covered.
+Print Assumptions RE.stlc.stlc_5.Claims.multi_outside_b.
+Print Assumptions RE.stlc.stlc_5.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_5.Claims.bug_soundness_refuted.
+Print Assumptions RE.stlc.stlc_5.Claims.bug_soundness_single_refuted.
+Print Assumptions RE.stlc.stlc_5.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_5.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_5.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_5.Claims.footprint_b_minus_F.
+From RE.stlc.stlc_6 Require Claims.
+Print Assumptions RE.stlc.stlc_6.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_6.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_6.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_6.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_6.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_6.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_6.Claims.bug_soundness_refuted.
+Print Assumptions RE.stlc.stlc_6.Claims.footprint_b_minus_F.
+Print Assumptions RE.stlc.stlc_6.Claims.multi_outside_b_refuted.
+Print Assumptions RE.stlc.stlc_6.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_6.Claims.multi_covered.
+From RE.stlc.stlc_7 Require Claims.
+Print Assumptions RE.stlc.stlc_7.Claims.bug_soundness_single.
+Print Assumptions RE.stlc.stlc_7.Claims.bug_soundness.
+Print Assumptions RE.stlc.stlc_7.Claims.footprint_b_in_F.
+Print Assumptions RE.stlc.stlc_7.Claims.multi_outside_b_refuted.
+Print Assumptions RE.stlc.stlc_7.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_7.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_7.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_7.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_7.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_7.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_7.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_7.Claims.multi_covered.
+From RE.stlc.stlc_8 Require Claims.
+Print Assumptions RE.stlc.stlc_8.Claims.bug_soundness_single.
+Print Assumptions RE.stlc.stlc_8.Claims.bug_soundness.
+Print Assumptions RE.stlc.stlc_8.Claims.footprint_b_in_F.
+Print Assumptions RE.stlc.stlc_8.Claims.multi_outside_b_refuted.
+Print Assumptions RE.stlc.stlc_8.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_8.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_8.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_8.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_8.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_8.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_8.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_8.Claims.multi_covered.
+From RE.stlc.stlc_9 Require Claims.
+Print Assumptions RE.stlc.stlc_9.Claims.bug_soundness_single.
+Print Assumptions RE.stlc.stlc_9.Claims.bug_soundness.
+Print Assumptions RE.stlc.stlc_9.Claims.footprint_b_in_F.
+Print Assumptions RE.stlc.stlc_9.Claims.multi_outside_b_refuted.
+Print Assumptions RE.stlc.stlc_9.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_9.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_9.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_9.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_9.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_9.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_9.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_9.Claims.multi_covered.
+From RE.stlc.stlc_10 Require Claims.
+Print Assumptions RE.stlc.stlc_10.Claims.bug_soundness_single.
+Print Assumptions RE.stlc.stlc_10.Claims.bug_soundness.
+Print Assumptions RE.stlc.stlc_10.Claims.footprint_b_in_F.
+Print Assumptions RE.stlc.stlc_10.Claims.multi_outside_b_refuted.
+Print Assumptions RE.stlc.stlc_10.Claims.single_factors.
+Print Assumptions RE.stlc.stlc_10.Claims.multi_factors.
+Print Assumptions RE.stlc.stlc_10.Claims.fix_correctness.
+Print Assumptions RE.stlc.stlc_10.Claims.fix_soundness_refuted.
+Print Assumptions RE.stlc.stlc_10.Claims.multi_not_alpha_factor.
+Print Assumptions RE.stlc.stlc_10.Claims.footprint_F_minus_b.
+Print Assumptions RE.stlc.stlc_10.Claims.refined_fix_soundness.
+Print Assumptions RE.stlc.stlc_10.Claims.multi_covered.
