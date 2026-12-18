@@ -5,7 +5,7 @@ From ExtLib Require Import Monad.
 From ExtLib.Data.Monads Require Import OptionMonad.
 Import MonadNotation.
 
-From STLC Require Import Impl Spec.
+From STLC Require Import Impl Spec Serialize.
 
 Derive Instance(Arbitrary, Fuzzy) for Typ.
 
@@ -21,7 +21,7 @@ Definition test_prop_SinglePreserve (e: Expr) :=
     prop_SinglePreserve e.
 
 Definition test_prop_SinglePreserve_fuzzer :=
-    fun (u : unit) => fuzzLoopWith (updMaxDiscard (updMaxSuccess (updAnalysis stdArgs true) num_tests) num_tests) arbitrary fuzz show test_prop_SinglePreserve.
+    fun (u : unit) => fuzzLoopWith (updMaxDiscard (updMaxSuccess (updAnalysis stdArgs true) num_tests) num_tests) arbitrary fuzz show_expr test_prop_SinglePreserve.
     
 (*! FuzzChick test_prop_SinglePreserve (test_prop_SinglePreserve_fuzzer tt). *)
 
@@ -29,7 +29,7 @@ Definition test_prop_MultiPreserve (e: Expr) :=
     prop_MultiPreserve e.
 
 Definition test_prop_MultiPreserve_fuzzer :=
-    fun (u : unit) => fuzzLoopWith (updMaxDiscard (updMaxSuccess (updAnalysis stdArgs true) num_tests) num_tests) arbitrary fuzz show test_prop_MultiPreserve.
+    fun (u : unit) => fuzzLoopWith (updMaxDiscard (updMaxSuccess (updAnalysis stdArgs true) num_tests) num_tests) arbitrary fuzz show_expr test_prop_MultiPreserve.
     
 (*! FuzzChick test_prop_MultiPreserve (test_prop_MultiPreserve_fuzzer tt). *)
     
