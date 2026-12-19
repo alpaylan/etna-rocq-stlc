@@ -30,6 +30,11 @@
           "!{fuzzer}"
         ]
       }
+    },
+    {
+      "Command": {
+        "command": "${workload_path}/build_replay"
+      }
     }
   ],
   "tags": {
@@ -55,7 +60,7 @@
               "Command": {
                 "command": "./main_exec",
                 "args": [
-                  "${workload_path}/${strategy}_exec ${property}"
+                  "${workload_path}/${strategy}_exec ${property} --seed ${seed}"
                 ],
                 "run_at": "${workload_path}"
               }
@@ -64,11 +69,24 @@
               "Command": {
                 "command": "${workload_path}/${strategy}_test_runner.native",
                 "args": [
-                  "${property}"
+                  "${property}",
+                  "--seed",
+                  "${seed}"
                 ]
               }
             }
           }
+        }
+      }
+    ],
+    "test": [
+      {
+        "Command": {
+          "command": "${workload_path}/Replay.native",
+          "args": [
+            "${inputs}",
+            "${property}"
+          ]
         }
       }
     ],

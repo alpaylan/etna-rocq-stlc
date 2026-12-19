@@ -31,4 +31,16 @@ let () =
 ".
 
 
+(* `--seed N` seeds QuickChick's random state, so that the same seed reproduces
+   the same trial (the same number of tests and the same counterexample).
+   Without it the state is seeded from the system, as before. *)
+Extract Constant newRandomSeed => "
+  (let rec seed_arg i =
+     if i + 1 >= Array.length Sys.argv then None
+     else if Sys.argv.(i) = ""--seed"" then Some (int_of_string Sys.argv.(i + 1))
+     else seed_arg (i + 1) in
+   match seed_arg 1 with
+   | Some seed -> Random.State.make [| seed |]
+   | None -> Random.State.make_self_init ())".
+
 Extraction "TypeBasedFuzzer_test_runner.ml" qctest_test_prop_SinglePreserve qctest_test_prop_MultiPreserve  qctest_map.

@@ -1,0 +1,12 @@
+#!/bin/bash
+
+set -e
+
+if [ $# -ne 0 ]; then
+    echo "Error: Running the script takes no arguments."
+    echo "Usage: $0"
+    exit 1
+fi
+
+# Compile the replay runner (Runners/Replay.v extracts Replay.ml); it serves the `test` capability.
+ocamlfind ocamlopt -linkpkg -package zarith -package unix -thread -rectypes Replay.mli Replay.ml -o Replay.native

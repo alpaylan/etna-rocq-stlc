@@ -1,6 +1,7 @@
 -Q . STLC
 Src/Impl.v
 Src/Spec.v
+Src/Serialize.v
 Src/BespokeGeneration.v
 Src/SpecBasedGeneration.v
 Src/TypeBasedGeneration.v
@@ -13,3 +14,4 @@ Runners/BespokeGenerator_test_runner.v
 Runners/TypeBasedGenerator_test_runner.v
 Runners/SpecificationBasedGenerator_test_runner.v
 Runners/TypeBasedFuzzer_test_runner.v
+Runners/Replay.v
